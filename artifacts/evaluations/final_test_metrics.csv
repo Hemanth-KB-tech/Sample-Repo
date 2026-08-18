@@ -1,0 +1,2 @@
+model,C,threshold,test_rows,test_profiles,accuracy,balanced_accuracy,precision,recall,f1,roc_auc,pr_auc,brier_score,true_negatives,false_positives,false_negatives,true_positives
+Logistic Regression,1.0,0.43,600,200,0.8283333333333334,0.8268974256369215,0.792507204610951,0.8986928104575164,0.8422664624808576,0.9306611533502289,0.9362337401131438,0.1092024211118077,222,72,31,275
