@@ -224,7 +224,7 @@ def main():
     print("\n" + "=" * 70)
     print("VALIDATION PASSED")
     print("=" * 70)
-
+    print("Dataset is valid and ready for use.")
 
 if __name__ == "__main__":
     main()
